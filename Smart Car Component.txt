@@ -1,0 +1,9 @@
+Microcontroller-NodeMCU ESP8266 Development Board
+Motor Driver-L298N Motor Driver Module
+DC Motors-BO Gear Motor (Yellow, 150 RPM)
+Robot Chassis-4WD Acrylic Chassis Kit
+Battery Pack-2x 18650 Li-ion with Holder
+Wheels-65mm Robot Wheels
+Ultrasonic Sensor (Optional)-HC-SC04
+Jumper Wires-Male-Male / Male-Female Set
+Voltage Regulator (Optional)-LM2596 Buck Converter
